@@ -1,8 +1,6 @@
 # DualSimEval-Simlarity-Aware-Mixstyle
 # DualSimEval & Similarity-Aware MixStyle for Insulator Defect Detection
 
-This repository contains the code and data resources for our paper:
-
 > **Insulator Self-Blast Defect Detection via DualSimEval and Similarity-Aware MixStyle Using Synthetic and Few-Shot Real-World Data**  
 > Qingzhen Liu, Yadong Liu, Yingjie Yan, Haoyu Xu, Qian Jiang, Xiuchen Jiang
 
@@ -35,7 +33,8 @@ To tackle this, we propose a **two-stage framework**:
 ---
 ## 🎨 Similarity-Aware MixStyle
 
-![Similarity-Aware MixStyle](https://github.com/user-attachments/assets/3e0f7afe-8b97-44f6-a8cf-378ea690c81a)
+<img src="https://github.com/user-attachments/assets/3e0f7afe-8b97-44f6-a8cf-378ea690c81a" alt="fig1" width="50%">
+
 
 ---
 
@@ -47,6 +46,6 @@ To tackle this, we propose a **two-stage framework**:
 
 - **Similarity-Aware MixStyle Results**
 
-![MixStyle Results](https://github.com/user-attachments/assets/4bd9c37f-3927-47bc-b540-e5e2cd340d4f)
+<img src="https://github.com/user-attachments/assets/4bd9c37f-3927-47bc-b540-e5e2cd340d4f" alt="MixStyle Results" width="50%">
 
 
